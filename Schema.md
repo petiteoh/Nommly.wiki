@@ -80,12 +80,12 @@
 
 **how would I create a few hashtags at once? does it get parsed by spaces? a bit confused may be overthinking
 
-## `Comments`
+## `Reviews`
 | column name         | data type         | details                  |
 |-	              |-	          |-	                     |
 | id                  | integer           | not null, primary key    |
 | rating              | integer           | not null                 |
-| body                | string            | not null                 |
+| review              | string            | not null                 |
 | user_id             | integer           | not null, indexed        |
 | recipe_id           | integer           | not null, indexed        |
 | created_at          | datetime          | not null                 |
