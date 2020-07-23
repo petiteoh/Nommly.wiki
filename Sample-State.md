@@ -1,4 +1,4 @@
-`{
+<pre><code>{
   entities: {
     users: {
       1: {
@@ -77,4 +77,4 @@
     reviewForm: ["Your review is too short and leaves us hungry for more. We require at least 20 characters."],
   },
   session: { currentUserId: 2 }
-}`
+}</code></pre>
