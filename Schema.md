@@ -6,7 +6,7 @@
 | id                  | integer           | not null, primary key    |
 | email               | string            | not null, indexed, unique|
 | display_name        | string            | not null                 |
-| display_picture_url | string            |                          |
+| icon_url            | string            |                          |
 | password_digest     | string            | not null                 |
 | session_token       | string            | not null, indexed, unique|
 | created_at          | datetime          | not null                 |
@@ -24,7 +24,7 @@
 | display_name        | string            | not null                 |
 | bio                 | string            | not null                 |
 | website             | string            | not null                 |
-| display_picture_url | string            | not null                 |
+| icon_url            | string            | not null                 |
 | created_at          | datetime          | not null                 |
 | updated_at          | datetime          | not null                 |
 
@@ -53,7 +53,7 @@
 | nutrition           | string            |                          |
 | time                | date              |                          |
 | directions          | date              | not null                 |
-| display_picture_url | string            |                          |
+| icon_url            | string            |                          |
 | created_at          | datetime          | not null                 |
 | updated_at          | datetime          | not null                 |
 
