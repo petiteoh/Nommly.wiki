@@ -12,6 +12,10 @@
 | `created_at`        | datetime          | not null                 |
 | `updated_at`        | datetime          | not null                 |
 
+> index on `email, unique: true` <br>
+> index on `session_token`, unique: true <br>
+<br>
+
 ## `user_preferences`
 | column name         | data type         | details                  |
 |-	              |-	          |-	                     |
@@ -22,6 +26,10 @@
 | `created_at`        | datetime          | not null                 |
 | `updated_at`        | datetime          | not null                 |
 
+> `preferable_id` and `preferable_type` references `users`, `cuisines`, and `ingredients`<br>
+> index on `[:preferable_id, preferable_type], unique: true`
+<br>
+
 ## `recipes`
 | column name         | data type         | details                  |
 |-	              |-	          |-	                     |
@@ -29,12 +37,18 @@
 | `title`             | string            | not null                 |
 | `description`       | text              |                          |
 | `calories`          | integer           |                          |
-| `time`              | datetime          |                          |
+| `time`              | time              |                          |
 | `cuisine_id`        | integer           | not null                 |
 | `course_id`         | integer           | not null                 |
 | `directions`        | text              | not null                 |
 | `created_at`        | datetime          | not null                 |
 | `updated_at`        | datetime          | not null                 |
+
+> `cuisine_id` references `cuisines` <br>
+> `course_id` references `courses` <br>
+> index on `cuisine_id` <br>
+> index on `course_id` 
+<br>
 
 ## `ingredients`
 | column name         | data type         | details                  |
@@ -43,6 +57,9 @@
 | `ingredient`        | string            | not null                 |
 | `created_at`        | datetime          | not null                 |
 | `updated_at`        | datetime          | not null                 |
+
+> index on `ingredient, unique: true` 
+<br>
 
 ## `recipe_ingredients`
 | column name         | data type         | details                  |
@@ -53,6 +70,11 @@
 | `created_at`        | datetime          | not null                 |
 | `updated_at`        | datetime          | not null                 |
 
+> `recipe_id` references `recipes` <br>
+> `ingredient_id` references `ingredients` <br>
+> index on [:recipe_id, :ingredient_id], unique: true`
+<br>
+
 ## `cuisines`
 | column name         | data type         | details                  |
 |-	              |-	          |-	                     |
@@ -60,6 +82,9 @@
 | `cuisine`           | string            | not null                 |
 | `created_at`        | datetime          | not null                 |
 | `updated_at`        | datetime          | not null                 |
+
+> index on `cuisine, unique: true` 
+<br>
 
 ## `courses`
 | column name         | data type         | details                  |
@@ -69,6 +94,9 @@
 | `created_at`        | datetime          | not null                 |
 | `updated_at`        | datetime          | not null                 |
 
+> index on `courses, unique: true` 
+<br>
+
 ## `yums`
 | column name         | data type         | details                  |
 |-	              |-	          |-	                     |
@@ -77,6 +105,11 @@
 | `recipe_id`         | integer           | not null, indexed        |
 | `created_at`        | datetime          | not null                 |
 | `updated_at`        | datetime          | not null                 |
+
+> `user_id` references `users` <br>
+> `recipe_id` references `recipes` <br>
+> index on [:user_id, :recipe_id], unique: true`
+<br>
 
 ***
 BONUS
