@@ -29,7 +29,7 @@
 | `title`             | string            | not null                 |
 | `description`       | text              |                          |
 | `calories`          | integer           |                          |
-| `time`              | date              |                          |
+| `time`              | datetime          |                          |
 | `cuisine_id`        | integer           | not null                 |
 | `course_id`         | integer           | not null                 |
 | `directions`        | text              | not null                 |
