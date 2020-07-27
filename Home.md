@@ -1,6 +1,6 @@
 # Welcome to the Nommly wiki! 
 
-[Nommly Live on Heroku!](tbd)
+[Nommly Live on Heroku](https://nommly.herokuapp.com/)
 
 ### Nommly's Design Documents List:
 
