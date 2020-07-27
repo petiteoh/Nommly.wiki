@@ -13,7 +13,7 @@
 | `updated_at`        | datetime          | not null                 |
 
 > index on `email, unique: true` <br>
-> index on `session_token`, unique: true <br>
+> index on `session_token, unique: true` <br>
 <br>
 
 ## `user_preferences`
@@ -72,7 +72,7 @@
 
 > `recipe_id` references `recipes` <br>
 > `ingredient_id` references `ingredients` <br>
-> index on [:recipe_id, :ingredient_id], unique: true`
+> index on `[:recipe_id, :ingredient_id], unique: true`
 <br>
 
 ## `cuisines`
