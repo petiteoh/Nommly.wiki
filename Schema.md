@@ -35,9 +35,9 @@
 |-	              |-	          |-	                     |
 | `id`                | integer           | not null, primary key    |
 | `title`             | string            | not null                 |
-| `description`       | text              |                          |
+| `description`       | text              | not null                 |
 | `calories`          | integer           |                          |
-| `time`              | time              |                          |
+| `total_time`        | time              |                          |
 | `cuisine_id`        | integer           | not null                 |
 | `course_id`         | integer           | not null                 |
 | `directions`        | text              | not null                 |
@@ -94,7 +94,7 @@
 | `created_at`        | datetime          | not null                 |
 | `updated_at`        | datetime          | not null                 |
 
-> index on `courses, unique: true` 
+> index on `course, unique: true` 
 <br>
 
 ## `yums`
