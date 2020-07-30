@@ -34,6 +34,7 @@
 | column name         | data type         | details                  |
 |-	              |-	          |-	                     |
 | `id`                | integer           | not null, primary key    |
+| `creator`           | string            |                          |
 | `title`             | string            | not null                 |
 | `description`       | text              | not null                 |
 | `calories`          | integer           |                          |
