@@ -23,27 +23,13 @@
     recipes: {
       1: {
         id: 1,
-        title: "Watermelon Juice Recipe",
-        description: "Learn how to make watermelon juice with just one ingredient!",
-        iconUrl: "https://www.thedeliciouscrescent.com/wp-content/uploads/2019/05/Watermelon-Juice-Square.jpg"
-        ingredients: [Watermelon],
-        nutrition: {
-                     calories: 85,
-                     fiber: 15,
-                     sugar: 25,
-                     carbs: 10,
-                     fats: 5,
-                     sodium: 0
-                   },
-        time: {
-                hours: 0,
-                minutes: 15
-              },
-        directions: {
-                      1: "Cut out watermelon.",
-                      2: "Blend it all up.",
-                      3: "Consume."
-                    },
+        creator: "NUMMLY",
+        title: "Pretzels",
+        description: "30 minute soft pretzels",
+        calories: 400,
+        total_time: "00:30:00"
+        directions: "https://sallysbakingaddiction.com/30-minute-whole-wheat-pretzels/",
+        ingredientIds: [1,4,5,6,1],
         tags: [fruit, summer, juice, watermelon, drink],
         rating: 4.7,
         yumms: 512,
