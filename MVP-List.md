@@ -15,7 +15,6 @@ Nommly is a Yummly clone. Yummly is a really cool app that at its core allows fo
 
    > Visitor will have a random feed of popular recipes shown <br>
    > Visitor can filter feed according to preferences <br>
-   > Visitor is able to expand on recipe posts to get more information <br>
    > Each recipe will have its own page with predefined details <br>
    > Recipes can be commented on, rated, and yumm'd
 
