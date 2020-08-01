@@ -98,7 +98,7 @@
 > index on `course, unique: true` 
 <br>
 
-## `yums`
+## `noms`
 | column name         | data type         | details                  |
 |-	              |-	          |-	                     |
 | `id`                | integer           | not null, primary key    |
